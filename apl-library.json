@@ -1,0 +1,20 @@
+{
+  "name": "pybaselines",
+  "package": "pybaselines",
+  "version": "1.0.0",
+  "title": "مكتبة pybaselines — مكتبة pybaselines للغة APL للغة APL",
+  "description": "مكتبة pybaselines للغة APL. كلمات عربية للغة APL تلف حزمة pybaselines.",
+  "entry": "pybaselines_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pybaselines"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pybaselines"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pybaselines"
+}
