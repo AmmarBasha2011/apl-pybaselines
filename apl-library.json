@@ -3,7 +3,7 @@
  "package": "pybaselines",
  "version": "1.0.0",
  "title": "مكتبة pybaselines للغة APL",
- "description": "مكتبة pybaselines للغة APL. كلمات عربية للغة APL تلف حزمة pybaselines.",
+ "description": "تصحيح خط الأساس للبيانات التجريبية بأسماء عربية: الخوارزميات والضبط.",
  "entry": "pybaselines_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
